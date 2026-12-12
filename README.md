@@ -6,9 +6,8 @@ Sistema para **solicitante, aprovador e financeiro** gerenciarem despesas em vá
 
 | Item | Valor |
 |---|---|
-| Integrantes | _Nome 1 (@git-user-1)_ · _Nome 2 (@git-user-2)_ |
+| Integrante | Luiz Eduardo Woicik |
 | Cenário | 17 — FinOps Pro (despesas multimoeda) |
-| Commit avaliado | `_preencher com o hash final_` |
 | Interface | http://localhost:5080 |
 | Swagger | http://localhost:5100/swagger |
 | Serviço externo | PTAX/BCB — https://dadosabertos.bcb.gov.br/dataset/taxas-de-cambio-todos-os-boletins-diarios |
@@ -123,6 +122,7 @@ dotnet run --project src/FinOpsPro.Api
 ```
 
 ## 5. Perfis de demonstração
+**Foram criados botões para facilitar o acesso (que obviamente não deveriam existir em uma aplicação real) e agilizar testes e apresentação**
 
 Senha de todos: **`Demo@2026`**
 
