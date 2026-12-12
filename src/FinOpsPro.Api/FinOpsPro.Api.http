@@ -1,0 +1,29 @@
+### FinOps Pro — requisições de exemplo (VS Code REST Client / Visual Studio .http)
+@api = http://localhost:5100
+
+### [Público] Cotação PTAX num domingo-feriado (15/11/2026) → usa 13/11/2026
+GET {{api}}/api/publico/cotacoes/USD?data=2026-11-15&valor=780
+
+### [Público] Entrada inválida tratada (400)
+GET {{api}}/api/publico/cotacoes/US1?data=2026-11-15
+
+### [Público] Login
+# @name login
+POST {{api}}/api/auth/login
+Content-Type: application/json
+
+{ "email": "ana@finops.local", "senha": "Demo@2026" }
+
+### [Autenticado] Sem token → 401
+GET {{api}}/api/adiantamentos
+
+### [Autenticado] Com token
+GET {{api}}/api/adiantamentos?escopo=meus
+Authorization: Bearer {{login.response.body.token}}
+
+### [Autenticado] Perfil errado → 403 (Ana não é Financeiro)
+POST {{api}}/api/adiantamentos/1/pagar
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{ "dataPagamento": "2026-11-06" }

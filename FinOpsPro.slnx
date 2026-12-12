@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FinOpsPro.Data/FinOpsPro.Data.csproj" />
+    <Project Path="src/FinOpsPro.Api/FinOpsPro.Api.csproj" />
+    <Project Path="src/FinOpsPro.Web/FinOpsPro.Web.csproj" />
+  </Folder>
+</Solution>

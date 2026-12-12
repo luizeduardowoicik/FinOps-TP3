@@ -1,0 +1,18 @@
+# Build
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+
+# Segredos e configuração local (NUNCA versionar)
+.env
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+
+# SO
+.DS_Store
+Thumbs.db
