@@ -1,4 +1,4 @@
-# FinOps Pro — Despesas multimoeda
+
 
 Trabalho final de **Tópicos em Programação III (2026.2)** — cenário **17 · FinOps Pro**.
 
